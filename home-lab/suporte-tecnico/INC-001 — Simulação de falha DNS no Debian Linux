@@ -81,7 +81,7 @@ Nesse primeiro teste, o comando retornou endereços IPv6 associados ao domínio 
 
 Portanto, a resolução DNS estava funcionando normalmente antes da simulação.
 
-## 4. Simulando a falha
+4. Simulando a falha
 
 Depois de verificar que a rede estava funcionando, comecei a simulação.
 
@@ -215,7 +215,7 @@ Antes desse exercício, eu conhecia a função do DNS principalmente pela teoria
 
 ---
 
-**Projeto:** Home Lab — Suporte Técnico, Redes e Cybersecurity  
+Projeto: Home Lab — Suporte Técnico, Redes e Cybersecurity  
 **Laboratório:** INC-001  
 **Sistema:** Debian Linux  
 **Objetivo:** praticar diagnóstico e resolução de problemas de conectividade.
